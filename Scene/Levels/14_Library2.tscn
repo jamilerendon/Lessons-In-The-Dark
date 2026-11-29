@@ -4179,6 +4179,22 @@ texture = ExtResource("3_4bjf0")
 [sub_resource type="TileSet" id="TileSet_dsu3u"]
 sources/0 = SubResource("TileSetAtlasSource_bthx7")
 
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_bthx7"]
+a = Vector2(77, 261)
+b = Vector2(164, 261)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_dsu3u"]
+a = Vector2(77, 261)
+b = Vector2(164, 261)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_72rut"]
+a = Vector2(6, 163)
+b = Vector2(92, 163)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_lnl1d"]
+a = Vector2(6, 163)
+b = Vector2(92, 163)
+
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_10tc3"]
 a = Vector2(-44, 0)
 b = Vector2(40, 0)
@@ -4243,6 +4259,26 @@ position = Vector2(223, 299)
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D2" unique_id=1125905383]
 polygon = PackedVector2Array(0, 90, 0, 352, 640, 352, 640, 90, 0, 90, -1, -1, 641, -1, 641, 353, -1, 353, -1, -1)
+
+[node name="Left Desk" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1674858612]
+shape = SubResource("SegmentShape2D_bthx7")
+
+[node name="Right Desk" type="CollisionShape2D" parent="StaticBody2D2" unique_id=703512176]
+position = Vector2(399, 0)
+shape = SubResource("SegmentShape2D_dsu3u")
+
+[node name="Left Couch" type="CollisionPolygon2D" parent="StaticBody2D2" unique_id=1918707216]
+polygon = PackedVector2Array(103, 347, 103, 321, 44, 320, 44, 288, 20, 288, 20, 270, 6, 270, 6, 347)
+
+[node name="Right Couch" type="CollisionPolygon2D" parent="StaticBody2D2" unique_id=770632956]
+polygon = PackedVector2Array(534, 348, 534, 320, 596, 320, 596, 288, 620, 288, 620, 270, 634, 270, 634, 348)
+
+[node name="Left Stand" type="CollisionShape2D" parent="StaticBody2D2" unique_id=569651279]
+shape = SubResource("SegmentShape2D_72rut")
+
+[node name="Right Stand" type="CollisionShape2D" parent="StaticBody2D2" unique_id=213420690]
+position = Vector2(544, 0)
+shape = SubResource("SegmentShape2D_lnl1d")
 
 [node name="L14ToL13" type="Area2D" parent="." unique_id=1355799568]
 position = Vector2(225, 311)

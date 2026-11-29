@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://bwfnil2ogdbl8"]
+
+[ext_resource type="Script" uid="uid://cnpfkpehjy1di" path="res://Scripts/ToBeContinued.gd" id="1_2a7c6"]
+[ext_resource type="FontFile" uid="uid://criadhkfkeewx" path="res://Scene/Menu/CrowveilRegular-1jxjv.ttf" id="2_vexjr"]
+
+[node name="ToBeContinued" type="Control" unique_id=707393391]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2a7c6")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=184430401]
+layout_mode = 1
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="." unique_id=2092611579]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_vexjr")
+theme_override_font_sizes/font_size = 32
+text = "To Be Continued..."
+horizontal_alignment = 1
+vertical_alignment = 1

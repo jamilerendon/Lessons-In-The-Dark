@@ -4707,6 +4707,15 @@ texture = ExtResource("3_avgp8")
 [sub_resource type="TileSet" id="TileSet_jq2s7"]
 sources/0 = SubResource("TileSetAtlasSource_s8nah")
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xvx6h"]
+size = Vector2(80, 192)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r56om"]
+size = Vector2(107, 53)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f5fhm"]
+size = Vector2(96, 104)
+
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_3xa8e"]
 a = Vector2(34, 0)
 b = Vector2(-33, 0)
@@ -4784,6 +4793,22 @@ position = Vector2(214, 291)
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=171791420]
 polygon = PackedVector2Array(0, 90, 0, 352, 640, 352, 640, 90, 0, 90, -1, -1, 641, -1, 641, 353, -1, 353, -1, -1)
+
+[node name="Left Desks" type="CollisionShape2D" parent="StaticBody2D" unique_id=748344631]
+position = Vector2(102, 256)
+shape = SubResource("RectangleShape2D_xvx6h")
+
+[node name="Right Desks" type="CollisionShape2D" parent="StaticBody2D" unique_id=1448403877]
+position = Vector2(552, 256)
+shape = SubResource("RectangleShape2D_xvx6h")
+
+[node name="Teacher Desk" type="CollisionShape2D" parent="StaticBody2D" unique_id=403316897]
+position = Vector2(335.5, 139.5)
+shape = SubResource("RectangleShape2D_r56om")
+
+[node name="Middle Desk" type="CollisionShape2D" parent="StaticBody2D" unique_id=1639452204]
+position = Vector2(336, 244)
+shape = SubResource("RectangleShape2D_f5fhm")
 
 [node name="L12ToL11" type="Area2D" parent="." unique_id=137133627]
 script = ExtResource("4_avgp8")
