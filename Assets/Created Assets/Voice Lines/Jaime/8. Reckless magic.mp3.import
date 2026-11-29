@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cf4df8itquk3c"
+path="res://.godot/imported/8. Reckless magic.mp3-5b47fe972256b9c1e1dab4e3d8e18f08.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jaime/8. Reckless magic.mp3"
+dest_files=["res://.godot/imported/8. Reckless magic.mp3-5b47fe972256b9c1e1dab4e3d8e18f08.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

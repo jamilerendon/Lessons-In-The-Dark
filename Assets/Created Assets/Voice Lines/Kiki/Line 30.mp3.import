@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://buupt3opiof7m"
+path="res://.godot/imported/Line 30.mp3-e751ff20fb1c8c9973008bcec8f30a6b.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Kiki/Line 30.mp3"
+dest_files=["res://.godot/imported/Line 30.mp3-e751ff20fb1c8c9973008bcec8f30a6b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

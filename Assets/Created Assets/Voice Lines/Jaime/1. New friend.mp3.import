@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c5hirbg042mbf"
+path="res://.godot/imported/1. New friend.mp3-245a5d5c81d3181f7e13f1cb37122421.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jaime/1. New friend.mp3"
+dest_files=["res://.godot/imported/1. New friend.mp3-245a5d5c81d3181f7e13f1cb37122421.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

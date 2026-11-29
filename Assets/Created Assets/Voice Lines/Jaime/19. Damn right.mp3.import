@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://caj30axgn1tvt"
+path="res://.godot/imported/19. Damn right.mp3-2319db8432ce701f00075e762fb0c5be.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jaime/19. Damn right.mp3"
+dest_files=["res://.godot/imported/19. Damn right.mp3-2319db8432ce701f00075e762fb0c5be.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

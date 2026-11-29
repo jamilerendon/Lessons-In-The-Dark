@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://drsru8llflqfa"
+path="res://.godot/imported/13. The library.mp3-d1f77cdaa682cf13f6a77d30cb59988f.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jaime/13. The library.mp3"
+dest_files=["res://.godot/imported/13. The library.mp3-d1f77cdaa682cf13f6a77d30cb59988f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

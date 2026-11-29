@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://61hhkmallcgu"
+path="res://.godot/imported/18. Oh sorry =(.mp3-205cbfe5ed69c6ec277e93d00ca37583.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jaime/18. Oh sorry =(.mp3"
+dest_files=["res://.godot/imported/18. Oh sorry =(.mp3-205cbfe5ed69c6ec277e93d00ca37583.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

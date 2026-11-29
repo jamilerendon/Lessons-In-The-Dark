@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://1h2busv6kbcu"
+path="res://.godot/imported/22. Chud.mp3-2a94efc84a0e3a6f81cbb565cae07474.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jaime/22. Chud.mp3"
+dest_files=["res://.godot/imported/22. Chud.mp3-2a94efc84a0e3a6f81cbb565cae07474.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

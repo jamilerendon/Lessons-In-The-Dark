@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bxce5qset1mx4"
+path="res://.godot/imported/10. Did they hurt you.mp3-8507667be8eab3063de6e6740ae805f8.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jaime/10. Did they hurt you.mp3"
+dest_files=["res://.godot/imported/10. Did they hurt you.mp3-8507667be8eab3063de6e6740ae805f8.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

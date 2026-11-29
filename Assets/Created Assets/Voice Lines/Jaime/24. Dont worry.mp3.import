@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c5mvwoj8mkwjm"
+path="res://.godot/imported/24. Dont worry.mp3-b2e2c4bd434e4eb07f2f79aa8eec22d5.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jaime/24. Dont worry.mp3"
+dest_files=["res://.godot/imported/24. Dont worry.mp3-b2e2c4bd434e4eb07f2f79aa8eec22d5.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

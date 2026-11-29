@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://srm6i442c4qf"
+path="res://.godot/imported/Line 59.mp3-009493deaeb2bbdcae34ea8e3d353b8e.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Kiki/Line 59.mp3"
+dest_files=["res://.godot/imported/Line 59.mp3-009493deaeb2bbdcae34ea8e3d353b8e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

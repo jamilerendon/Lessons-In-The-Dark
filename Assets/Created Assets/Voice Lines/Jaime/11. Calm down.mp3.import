@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://crorxvrk3i6mh"
+path="res://.godot/imported/11. Calm down.mp3-7b94b56650758b1d6ba84a0399697a59.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jaime/11. Calm down.mp3"
+dest_files=["res://.godot/imported/11. Calm down.mp3-7b94b56650758b1d6ba84a0399697a59.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

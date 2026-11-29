@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://377juxmikg4n"
+path="res://.godot/imported/21. You guys for real.mp3-d73daa908027513d587850c379b39400.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jaime/21. You guys for real.mp3"
+dest_files=["res://.godot/imported/21. You guys for real.mp3-d73daa908027513d587850c379b39400.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

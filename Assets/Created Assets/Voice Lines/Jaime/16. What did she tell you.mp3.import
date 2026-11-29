@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://0rqwrbarscvr"
+path="res://.godot/imported/16. What did she tell you.mp3-f2f93b9cec49260f0dc328527d54f99b.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jaime/16. What did she tell you.mp3"
+dest_files=["res://.godot/imported/16. What did she tell you.mp3-f2f93b9cec49260f0dc328527d54f99b.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

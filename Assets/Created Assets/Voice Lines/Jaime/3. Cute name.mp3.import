@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://6qfs1g8ea7lk"
+path="res://.godot/imported/3. Cute name.mp3-4c5e0e5a0e8590d2a526bbd3d39ec8d5.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jaime/3. Cute name.mp3"
+dest_files=["res://.godot/imported/3. Cute name.mp3-4c5e0e5a0e8590d2a526bbd3d39ec8d5.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

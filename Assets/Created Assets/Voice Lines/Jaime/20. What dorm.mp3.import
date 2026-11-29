@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cknxtrws5d78j"
+path="res://.godot/imported/20. What dorm.mp3-37cb0af2293f26c6116e6be90a352b63.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jaime/20. What dorm.mp3"
+dest_files=["res://.godot/imported/20. What dorm.mp3-37cb0af2293f26c6116e6be90a352b63.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
