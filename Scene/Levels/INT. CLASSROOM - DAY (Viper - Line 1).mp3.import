@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ctbmchv104aan"
+path="res://.godot/imported/INT. CLASSROOM - DAY (Viper - Line 1).mp3-fc5c6dbb926a6a5334f6258a8a7af730.mp3str"
+
+[deps]
+
+source_file="res://Scene/Levels/INT. CLASSROOM - DAY (Viper - Line 1).mp3"
+dest_files=["res://.godot/imported/INT. CLASSROOM - DAY (Viper - Line 1).mp3-fc5c6dbb926a6a5334f6258a8a7af730.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
