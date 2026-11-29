@@ -9,8 +9,8 @@
 [ext_resource type="Script" uid="uid://cc6rlpa2s5qh0" path="res://Scripts/MusicVolume.gd" id="4_ng4i6"]
 [ext_resource type="Script" uid="uid://pa872f0t5nuk" path="res://Scripts/SFXVolume.gd" id="5_kbsla"]
 [ext_resource type="Script" uid="uid://c4r0jkkjf8li7" path="res://Scripts/Level_Music.gd" id="8_tqsei"]
-[ext_resource type="AudioStream" uid="uid://2srn2ya7eveq" path="res://Assets/Music/LITD Home.mp3" id="9_gccs5"]
 [ext_resource type="AudioStream" uid="uid://bxsfvfad8efyx" path="res://Assets/Music/Fart.mp3" id="10_gccs5"]
+[ext_resource type="AudioStream" uid="uid://cpgsq4lewx8sb" path="res://Assets/Music/LITD Intro Wrapped.mp3" id="10_x42ci"]
 
 [sub_resource type="StyleBoxLine" id="StyleBoxLine_xvx6h"]
 color = Color(1, 1, 1, 1)
@@ -352,7 +352,7 @@ text = "Back to Menu"
 
 [node name="Level Music" type="Node" parent="." unique_id=1044615990]
 script = ExtResource("8_tqsei")
-track = ExtResource("9_gccs5")
+track = ExtResource("10_x42ci")
 
 [node name="SFXPreview" type="AudioStreamPlayer" parent="." unique_id=1932832050]
 process_mode = 3

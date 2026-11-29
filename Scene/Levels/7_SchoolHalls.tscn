@@ -13,9 +13,9 @@
 [ext_resource type="AudioStream" uid="uid://f5wbritvwlj" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 16.mp3" id="10_grf0e"]
 [ext_resource type="Texture2D" uid="uid://iigjcedxtflg" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Neutral_1.png" id="10_o00a8"]
 [ext_resource type="Script" uid="uid://c4r0jkkjf8li7" path="res://Scripts/Level_Music.gd" id="10_o7j81"]
-[ext_resource type="AudioStream" uid="uid://2srn2ya7eveq" path="res://Assets/Music/LITD Home.mp3" id="11_6rs7r"]
 [ext_resource type="Texture2D" uid="uid://dipxnock3ngfl" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Happy_1.png" id="11_o00a8"]
 [ext_resource type="Texture2D" uid="uid://dysn0gh6aqoaw" path="res://Assets/Created Assets/Characters/Pixel Sprites/JaneCharacterBase_1.png" id="15_v8qf1"]
+[ext_resource type="AudioStream" uid="uid://dy0md3pr8byqm" path="res://Assets/Music/LITD Vonaria Wrapped.mp3" id="16_grf0e"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_x3dwl"]
 texture = ExtResource("1_1ecrw")
@@ -2425,7 +2425,7 @@ rightPortraits = Array[Texture2D]([null, ExtResource("10_o00a8"), ExtResource("1
 
 [node name="Level Music" type="Node" parent="." unique_id=163243676]
 script = ExtResource("10_o7j81")
-track = ExtResource("11_6rs7r")
+track = ExtResource("16_grf0e")
 
 [connection signal="body_entered" from="L7ToL6" to="L7ToL6" method="_on_body_entered"]
 [connection signal="body_entered" from="L7ToL8" to="L7ToL8" method="_on_body_entered"]

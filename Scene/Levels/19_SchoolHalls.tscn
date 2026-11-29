@@ -11,8 +11,8 @@
 [ext_resource type="PackedScene" uid="uid://doxg5ai681w1t" path="res://Scene/dialogue_ui.tscn" id="7_p26qr"]
 [ext_resource type="Texture2D" uid="uid://d1x6f8ng0m6h5" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikifear.png" id="8_038vy"]
 [ext_resource type="Script" uid="uid://c4r0jkkjf8li7" path="res://Scripts/Level_Music.gd" id="9_5ssxk"]
-[ext_resource type="AudioStream" uid="uid://2srn2ya7eveq" path="res://Assets/Music/LITD Home.mp3" id="10_038vy"]
 [ext_resource type="Texture2D" uid="uid://cq36qi1cure50" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_tiki_evil1_1.png" id="10_uvl8n"]
+[ext_resource type="AudioStream" uid="uid://rpu7xcg4h15w" path="res://Assets/Music/LITD Dungeon Wrapped.mp3" id="13_uvl8n"]
 [ext_resource type="PackedScene" uid="uid://c7jjpryjr1gds" path="res://Scene/Other/ToBeContinuedTrigger.tscn" id="15_1la0q"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vj83p"]
@@ -2424,7 +2424,7 @@ rightPortraits = Array[Texture2D]([null, null, null, ExtResource("10_uvl8n")])
 
 [node name="Level Music" type="Node" parent="." unique_id=861396484]
 script = ExtResource("9_5ssxk")
-track = ExtResource("10_038vy")
+track = ExtResource("13_uvl8n")
 
 [node name="ToBeContinuedTrigger" parent="." unique_id=547710510 instance=ExtResource("15_1la0q")]
 position = Vector2(637, 171)

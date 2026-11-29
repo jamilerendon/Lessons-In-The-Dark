@@ -11,7 +11,6 @@
 [ext_resource type="AudioStream" uid="uid://3hl1vyg6voou" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 10.mp3" id="9_5w7mw"]
 [ext_resource type="Texture2D" uid="uid://c8qt2yaac5bns" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikineutral.png" id="9_43kob"]
 [ext_resource type="Script" uid="uid://c4r0jkkjf8li7" path="res://Scripts/Level_Music.gd" id="9_a2t7c"]
-[ext_resource type="AudioStream" uid="uid://bi3tmtqdwg1em" path="res://Assets/Music/LITD Forest.mp3" id="10_a2t7c"]
 [ext_resource type="AudioStream" uid="uid://blrwiuxgt6e8h" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 11.mp3" id="10_pu13w"]
 [ext_resource type="Texture2D" uid="uid://dxhjemi3fjrrj" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikihappy.png" id="10_xppx4"]
 [ext_resource type="Texture2D" uid="uid://dysn0gh6aqoaw" path="res://Assets/Created Assets/Characters/Pixel Sprites/JaneCharacterBase_1.png" id="11_h6ikq"]
@@ -22,6 +21,7 @@
 [ext_resource type="AudioStream" uid="uid://d1qn1lqgjs1ld" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 14.mp3" id="13_uujp2"]
 [ext_resource type="Texture2D" uid="uid://iigjcedxtflg" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Neutral_1.png" id="13_xppx4"]
 [ext_resource type="AudioStream" uid="uid://dku2paem123sf" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 15.mp3" id="14_xg71x"]
+[ext_resource type="AudioStream" uid="uid://5bixc5aon4aj" path="res://Assets/Music/LITD Forest Wrapped.mp3" id="22_5w7mw"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lmfi3"]
 texture = ExtResource("1_nxrb7")
@@ -9033,7 +9033,7 @@ rightPortraits = Array[Texture2D]([ExtResource("11_himsi"), ExtResource("11_hims
 
 [node name="Level Music" type="Node" parent="." unique_id=1043836992]
 script = ExtResource("9_a2t7c")
-track = ExtResource("10_a2t7c")
+track = ExtResource("22_5w7mw")
 
 [connection signal="body_entered" from="L6ToL5" to="L6ToL5" method="_on_body_entered"]
 [connection signal="body_entered" from="L6ToL7" to="L6ToL7" method="_on_body_entered"]

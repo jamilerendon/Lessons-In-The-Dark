@@ -13,13 +13,13 @@
 [ext_resource type="AudioStream" uid="uid://ux4bm3b342xt" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 18.mp3" id="9_p8a6g"]
 [ext_resource type="Script" uid="uid://c4r0jkkjf8li7" path="res://Scripts/Level_Music.gd" id="9_p12ux"]
 [ext_resource type="Texture2D" uid="uid://dxhjemi3fjrrj" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikihappy.png" id="10_s3os7"]
-[ext_resource type="AudioStream" uid="uid://2srn2ya7eveq" path="res://Assets/Music/LITD Home.mp3" id="10_tp4lv"]
 [ext_resource type="AudioStream" uid="uid://bkwdr8021m5ih" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 19.mp3" id="10_xv7d2"]
 [ext_resource type="Texture2D" uid="uid://iigjcedxtflg" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Neutral_1.png" id="11_pmy2e"]
 [ext_resource type="Texture2D" uid="uid://d1x6f8ng0m6h5" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikifear.png" id="11_s3os7"]
 [ext_resource type="AudioStream" uid="uid://hoqtbf340yx3" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 20.mp3" id="11_xv7d2"]
 [ext_resource type="Texture2D" uid="uid://dipxnock3ngfl" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Happy_1.png" id="12_p8a6g"]
 [ext_resource type="AudioStream" uid="uid://vcleh1efymcv" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 21.mp3" id="12_s3fls"]
+[ext_resource type="AudioStream" uid="uid://dy0md3pr8byqm" path="res://Assets/Music/LITD Vonaria Wrapped.mp3" id="20_s3fls"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_aeag7"]
 texture = ExtResource("1_s47h5")
@@ -4298,7 +4298,7 @@ rightPortraits = Array[Texture2D]([null, ExtResource("11_pmy2e"), ExtResource("1
 
 [node name="Level Music" type="Node" parent="." unique_id=1929501893]
 script = ExtResource("9_p12ux")
-track = ExtResource("10_tp4lv")
+track = ExtResource("20_s3fls")
 
 [connection signal="body_entered" from="L9ToL8" to="L9ToL8" method="_on_body_entered"]
 [connection signal="body_entered" from="L9ToL10" to="L9ToL10" method="_on_body_entered"]

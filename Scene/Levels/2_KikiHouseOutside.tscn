@@ -8,8 +8,8 @@
 [ext_resource type="PackedScene" uid="uid://cxxwgiy6njsrw" path="res://Scene/Other/Player.tscn" id="6_essnw"]
 [ext_resource type="Script" uid="uid://cxffuacekg88o" path="res://Doors/L2ToL1.gd" id="7_dsy2d"]
 [ext_resource type="Script" uid="uid://dcsg7hvt0ajlp" path="res://Doors/L2ToL3.gd" id="8_qimsi"]
+[ext_resource type="AudioStream" uid="uid://5bixc5aon4aj" path="res://Assets/Music/LITD Forest Wrapped.mp3" id="10_tj2xi"]
 [ext_resource type="Script" uid="uid://c4r0jkkjf8li7" path="res://Scripts/Level_Music.gd" id="11_dlfcb"]
-[ext_resource type="AudioStream" uid="uid://bi3tmtqdwg1em" path="res://Assets/Music/LITD Forest.mp3" id="12_s7usm"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dsy2d"]
 texture = ExtResource("1_fcauy")
@@ -6100,7 +6100,7 @@ position = Vector2(976, 415)
 
 [node name="Level Music" type="Node" parent="." unique_id=10992472]
 script = ExtResource("11_dlfcb")
-track = ExtResource("12_s7usm")
+track = ExtResource("10_tj2xi")
 
 [connection signal="body_entered" from="L2ToL1" to="L2ToL1" method="_on_body_entered"]
 [connection signal="body_entered" from="L2ToL3" to="L2ToL3" method="_on_body_entered"]

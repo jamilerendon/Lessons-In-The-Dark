@@ -14,7 +14,6 @@
 [ext_resource type="Texture2D" uid="uid://iigjcedxtflg" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Neutral_1.png" id="9_hhk1v"]
 [ext_resource type="AudioStream" uid="uid://ddntg2dv45qo6" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 5.mp3" id="9_q6vtc"]
 [ext_resource type="Texture2D" uid="uid://d1x6f8ng0m6h5" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikifear.png" id="9_w44bk"]
-[ext_resource type="AudioStream" uid="uid://bi3tmtqdwg1em" path="res://Assets/Music/LITD Forest.mp3" id="10_2es1j"]
 [ext_resource type="Texture2D" uid="uid://dxhjemi3fjrrj" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikihappy.png" id="10_t8cxr"]
 [ext_resource type="AudioStream" uid="uid://dukrc7od725uv" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 6.mp3" id="10_yrugs"]
 [ext_resource type="AudioStream" uid="uid://dxytn3kmwq8go" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 7.mp3" id="11_t7iny"]
@@ -22,6 +21,7 @@
 [ext_resource type="Texture2D" uid="uid://dipxnock3ngfl" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Happy_1.png" id="12_lx185"]
 [ext_resource type="Texture2D" uid="uid://cdky3yg7i5cg3" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Sad_1.png" id="13_lx185"]
 [ext_resource type="AudioStream" uid="uid://bejbvr134qtnn" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 9.mp3" id="13_nrq8k"]
+[ext_resource type="AudioStream" uid="uid://5bixc5aon4aj" path="res://Assets/Music/LITD Forest Wrapped.mp3" id="22_q6vtc"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3vhby"]
 texture = ExtResource("1_vaki1")
@@ -4175,7 +4175,7 @@ rightPortraits = Array[Texture2D]([ExtResource("9_hhk1v"), ExtResource("9_hhk1v"
 
 [node name="Level Music" type="Node" parent="." unique_id=959441293]
 script = ExtResource("9_2es1j")
-track = ExtResource("10_2es1j")
+track = ExtResource("22_q6vtc")
 
 [connection signal="body_entered" from="L4ToL3" to="L4ToL3" method="_on_body_entered"]
 [connection signal="body_entered" from="L4ToL5" to="L4ToL5" method="_on_body_entered"]

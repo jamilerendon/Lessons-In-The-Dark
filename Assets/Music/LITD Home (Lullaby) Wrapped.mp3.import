@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://4cdvtmcom1fb"
+path="res://.godot/imported/LITD Home (Lullaby) Wrapped.mp3-381c632bf8094c8267e1dc0019d86cd4.mp3str"
+
+[deps]
+
+source_file="res://Assets/Music/LITD Home (Lullaby) Wrapped.mp3"
+dest_files=["res://.godot/imported/LITD Home (Lullaby) Wrapped.mp3-381c632bf8094c8267e1dc0019d86cd4.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

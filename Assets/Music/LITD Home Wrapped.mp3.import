@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dkwsd61wwsh26"
+path="res://.godot/imported/LITD Home Wrapped.mp3-0c876948e16d744881ca9e520a82ee13.mp3str"
+
+[deps]
+
+source_file="res://Assets/Music/LITD Home Wrapped.mp3"
+dest_files=["res://.godot/imported/LITD Home Wrapped.mp3-0c876948e16d744881ca9e520a82ee13.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

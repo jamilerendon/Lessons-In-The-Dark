@@ -15,7 +15,6 @@
 [ext_resource type="PackedScene" uid="uid://doxg5ai681w1t" path="res://Scene/dialogue_ui.tscn" id="11_g5sx7"]
 [ext_resource type="Script" uid="uid://c4r0jkkjf8li7" path="res://Scripts/Level_Music.gd" id="12_lea41"]
 [ext_resource type="Texture2D" uid="uid://k4b5uw0c60ey" path="res://Assets/Created Assets/Characters/Pixel Sprites/JaimeCharacterBase_1.png" id="12_mqqy6"]
-[ext_resource type="AudioStream" uid="uid://2srn2ya7eveq" path="res://Assets/Music/LITD Home.mp3" id="13_0nw5d"]
 [ext_resource type="AudioStream" uid="uid://dqdkkx41hlv6c" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 22.mp3" id="13_aaldv"]
 [ext_resource type="Texture2D" uid="uid://dipxnock3ngfl" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Happy_1.png" id="13_amgqv"]
 [ext_resource type="AudioStream" uid="uid://c5hirbg042mbf" path="res://Assets/Created Assets/Voice Lines/Jaime/1. New friend.mp3" id="13_wx8kg"]
@@ -32,6 +31,7 @@
 [ext_resource type="AudioStream" uid="uid://cuh4kpmap3w47" path="res://Assets/Created Assets/Voice Lines/Jaime/5. Cool tricks.mp3" id="19_d5g8d"]
 [ext_resource type="Texture2D" uid="uid://iigjcedxtflg" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Neutral_1.png" id="19_wru0n"]
 [ext_resource type="Texture2D" uid="uid://7k8c5rytx1bw" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_jaime_happy_bust_1.png" id="20_30ku8"]
+[ext_resource type="AudioStream" uid="uid://dy0md3pr8byqm" path="res://Assets/Music/LITD Vonaria Wrapped.mp3" id="32_d5g8d"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1w3ds"]
 texture = ExtResource("1_nmhl8")
@@ -6622,7 +6622,7 @@ rightPortraits = Array[Texture2D]([null, ExtResource("16_vvl1w"), ExtResource("1
 
 [node name="Level Music" type="Node" parent="." unique_id=1131596549]
 script = ExtResource("12_lea41")
-track = ExtResource("13_0nw5d")
+track = ExtResource("32_d5g8d")
 
 [connection signal="body_entered" from="L10ToL9" to="L10ToL9" method="_on_body_entered"]
 [connection signal="body_entered" from="L10ToL11" to="L10ToL11" method="_on_body_entered"]

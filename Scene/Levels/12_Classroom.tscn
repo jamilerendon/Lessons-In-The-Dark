@@ -14,7 +14,6 @@
 [ext_resource type="Script" uid="uid://c4r0jkkjf8li7" path="res://Scripts/Level_Music.gd" id="9_s8nah"]
 [ext_resource type="Texture2D" uid="uid://d1x6f8ng0m6h5" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikifear.png" id="9_umdsn"]
 [ext_resource type="Texture2D" uid="uid://1qkieoisw1dv" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_valeria_serious_1.png" id="10_38eo8"]
-[ext_resource type="AudioStream" uid="uid://2srn2ya7eveq" path="res://Assets/Music/LITD Home.mp3" id="10_ipw7l"]
 [ext_resource type="Texture2D" uid="uid://6pjnrvyciyrc" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_leona_happy_bust_1.png" id="11_6sg03"]
 [ext_resource type="AudioStream" uid="uid://cliot0qtm3mop" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 28.mp3" id="12_3apl6"]
 [ext_resource type="AudioStream" uid="uid://br157px4r4xdp" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 29.mp3" id="13_lp8sw"]
@@ -28,6 +27,7 @@
 [ext_resource type="Texture2D" uid="uid://cof5fkk5olwn4" path="res://Assets/Created Assets/Characters/Pixel Sprites/LexiCharacterBase_1.png" id="20_6sf2i"]
 [ext_resource type="Texture2D" uid="uid://qriwab5c8ei4" path="res://Assets/Created Assets/Characters/Pixel Sprites/ProfessorSylvieCharacterBase_1.png" id="21_6ndmd"]
 [ext_resource type="Texture2D" uid="uid://d2xn6bnd246jp" path="res://Assets/Created Assets/Characters/Pixel Sprites/ValeriaCharacterBase_1.png" id="22_wghyv"]
+[ext_resource type="AudioStream" uid="uid://dy0md3pr8byqm" path="res://Assets/Music/LITD Vonaria Wrapped.mp3" id="28_yn00b"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3xa8e"]
 texture = ExtResource("1_8s6ev")
@@ -4857,7 +4857,7 @@ grow_vertical = 1
 
 [node name="Level Music" type="Node" parent="." unique_id=85482756]
 script = ExtResource("9_s8nah")
-track = ExtResource("10_ipw7l")
+track = ExtResource("28_yn00b")
 
 [connection signal="body_entered" from="L12ToL11" to="L12ToL11" method="_on_body_entered"]
 [connection signal="body_entered" from="L12ToL13" to="L12ToL13" method="_on_body_entered"]

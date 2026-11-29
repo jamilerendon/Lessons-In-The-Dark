@@ -9,7 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://dsru0pb0ktb4f" path="res://Scene/Dialogue/dialogue_trigger.tscn" id="7_k58hk"]
 [ext_resource type="PackedScene" uid="uid://doxg5ai681w1t" path="res://Scene/dialogue_ui.tscn" id="8_kfbwy"]
 [ext_resource type="Script" uid="uid://c4r0jkkjf8li7" path="res://Scripts/Level_Music.gd" id="9_nqlwv"]
-[ext_resource type="AudioStream" uid="uid://bi3tmtqdwg1em" path="res://Assets/Music/LITD Forest.mp3" id="10_nqlwv"]
+[ext_resource type="AudioStream" uid="uid://5bixc5aon4aj" path="res://Assets/Music/LITD Forest Wrapped.mp3" id="10_nqlwv"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_48od0"]
 texture = ExtResource("1_ihssk")

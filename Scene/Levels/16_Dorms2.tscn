@@ -12,13 +12,13 @@
 [ext_resource type="Script" uid="uid://c4r0jkkjf8li7" path="res://Scripts/Level_Music.gd" id="9_yao5i"]
 [ext_resource type="AudioStream" uid="uid://b01a74n16bhch" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 55.mp3" id="10_2wwcl"]
 [ext_resource type="Texture2D" uid="uid://dxhjemi3fjrrj" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikihappy.png" id="10_4ui80"]
-[ext_resource type="AudioStream" uid="uid://2srn2ya7eveq" path="res://Assets/Music/LITD Home.mp3" id="10_soccr"]
 [ext_resource type="Texture2D" uid="uid://iigjcedxtflg" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Neutral_1.png" id="11_gwqv3"]
 [ext_resource type="Texture2D" uid="uid://c8qt2yaac5bns" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikineutral.png" id="11_ldo5q"]
 [ext_resource type="AudioStream" uid="uid://c5ct2u22q08vy" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 56.mp3" id="11_qi1kp"]
 [ext_resource type="AudioStream" uid="uid://b2kymowy6aokw" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 57.mp3" id="12_a1ykl"]
 [ext_resource type="Texture2D" uid="uid://dysn0gh6aqoaw" path="res://Assets/Created Assets/Characters/Pixel Sprites/JaneCharacterBase_1.png" id="12_twalr"]
 [ext_resource type="Texture2D" uid="uid://dipxnock3ngfl" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Happy_1.png" id="13_474sl"]
+[ext_resource type="AudioStream" uid="uid://dy0md3pr8byqm" path="res://Assets/Music/LITD Vonaria Wrapped.mp3" id="19_2wwcl"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gnumx"]
 texture = ExtResource("1_muj6j")
@@ -5140,7 +5140,7 @@ rightPortraits = Array[Texture2D]([ExtResource("11_gwqv3"), null, ExtResource("1
 
 [node name="Level Music" type="Node" parent="." unique_id=456907145]
 script = ExtResource("9_yao5i")
-track = ExtResource("10_soccr")
+track = ExtResource("19_2wwcl")
 
 [connection signal="body_entered" from="L16ToL15" to="L16ToL15" method="_on_body_entered"]
 [connection signal="body_entered" from="L16ToL17" to="L16ToL17" method="_on_body_entered"]

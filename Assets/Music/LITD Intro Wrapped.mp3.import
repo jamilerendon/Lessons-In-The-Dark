@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cpgsq4lewx8sb"
+path="res://.godot/imported/LITD Intro Wrapped.mp3-e496dd8160cec60b8fbe416d91c9d282.mp3str"
+
+[deps]
+
+source_file="res://Assets/Music/LITD Intro Wrapped.mp3"
+dest_files=["res://.godot/imported/LITD Intro Wrapped.mp3-e496dd8160cec60b8fbe416d91c9d282.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

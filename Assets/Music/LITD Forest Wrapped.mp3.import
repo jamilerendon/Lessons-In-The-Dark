@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://5bixc5aon4aj"
+path="res://.godot/imported/LITD Forest Wrapped.mp3-addf73d474ea1279727ebe6b6ebc81a3.mp3str"
+
+[deps]
+
+source_file="res://Assets/Music/LITD Forest Wrapped.mp3"
+dest_files=["res://.godot/imported/LITD Forest Wrapped.mp3-addf73d474ea1279727ebe6b6ebc81a3.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -12,7 +12,6 @@
 [ext_resource type="PackedScene" uid="uid://dsru0pb0ktb4f" path="res://Scene/Dialogue/dialogue_trigger.tscn" id="8_dx2ly"]
 [ext_resource type="PackedScene" uid="uid://doxg5ai681w1t" path="res://Scene/dialogue_ui.tscn" id="9_mevet"]
 [ext_resource type="Script" uid="uid://c4r0jkkjf8li7" path="res://Scripts/Level_Music.gd" id="10_3rcni"]
-[ext_resource type="AudioStream" uid="uid://2srn2ya7eveq" path="res://Assets/Music/LITD Home.mp3" id="11_6ad6n"]
 [ext_resource type="AudioStream" uid="uid://jt5dkd1h0vlp" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 25.mp3" id="11_6jl68"]
 [ext_resource type="Texture2D" uid="uid://c8qt2yaac5bns" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikineutral.png" id="11_kxdco"]
 [ext_resource type="AudioStream" uid="uid://di4rfofhk2qcq" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 26.mp3" id="12_1aaah"]
@@ -22,6 +21,7 @@
 [ext_resource type="AudioStream" uid="uid://cgr4o5ee0d5wk" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 27.mp3" id="13_a648p"]
 [ext_resource type="Texture2D" uid="uid://6j31fltiipcg" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_tiki_bird.png" id="14_011sy"]
 [ext_resource type="Texture2D" uid="uid://bnfe4ibibm2ak" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_jaime_neutral_bust_1.png" id="14_75yjh"]
+[ext_resource type="AudioStream" uid="uid://dy0md3pr8byqm" path="res://Assets/Music/LITD Vonaria Wrapped.mp3" id="22_1aaah"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_csgep"]
 texture = ExtResource("1_6dv8f")
@@ -2435,7 +2435,7 @@ rightPortraits = Array[Texture2D]([null, ExtResource("13_75yjh"), ExtResource("1
 
 [node name="Level Music" type="Node" parent="." unique_id=1190975772]
 script = ExtResource("10_3rcni")
-track = ExtResource("11_6ad6n")
+track = ExtResource("22_1aaah")
 
 [connection signal="body_entered" from="L11ToL10" to="L11ToL10" method="_on_body_entered"]
 [connection signal="body_entered" from="L11ToL12" to="L11ToL12" method="_on_body_entered"]

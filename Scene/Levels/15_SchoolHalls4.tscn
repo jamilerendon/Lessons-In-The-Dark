@@ -14,7 +14,6 @@
 [ext_resource type="Texture2D" uid="uid://dxhjemi3fjrrj" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikihappy.png" id="10_oce2i"]
 [ext_resource type="Texture2D" uid="uid://k4b5uw0c60ey" path="res://Assets/Created Assets/Characters/Pixel Sprites/JaimeCharacterBase_1.png" id="11_4ukmk"]
 [ext_resource type="AudioStream" uid="uid://cknxtrws5d78j" path="res://Assets/Created Assets/Voice Lines/Jaime/20. What dorm.mp3" id="11_488gj"]
-[ext_resource type="AudioStream" uid="uid://2srn2ya7eveq" path="res://Assets/Music/LITD Home.mp3" id="11_bfd4d"]
 [ext_resource type="AudioStream" uid="uid://b38yya3kx8uv7" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 50.mp3" id="11_oxcyt"]
 [ext_resource type="Texture2D" uid="uid://iigjcedxtflg" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Neutral_1.png" id="12_14a6k"]
 [ext_resource type="AudioStream" uid="uid://dfuxabk6730ml" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 51.mp3" id="12_dah4j"]
@@ -31,6 +30,7 @@
 [ext_resource type="AudioStream" uid="uid://c5mvwoj8mkwjm" path="res://Assets/Created Assets/Voice Lines/Jaime/24. Dont worry.mp3" id="18_4penr"]
 [ext_resource type="AudioStream" uid="uid://b1dpxdyja51fa" path="res://Assets/Created Assets/Voice Lines/Jaime/25. Still dragging.mp3" id="19_mxcf5"]
 [ext_resource type="AudioStream" uid="uid://dmjnw151y1kdl" path="res://Assets/Created Assets/Voice Lines/Jaime/26. Let me know (flirty).mp3" id="21_vq7jk"]
+[ext_resource type="AudioStream" uid="uid://dy0md3pr8byqm" path="res://Assets/Music/LITD Vonaria Wrapped.mp3" id="31_vq7jk"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lkjea"]
 texture = ExtResource("1_0eemd")
@@ -2446,7 +2446,7 @@ rightPortraits = Array[Texture2D]([null, ExtResource("13_14a6k"), ExtResource("1
 
 [node name="Level Music" type="Node" parent="." unique_id=1365922998]
 script = ExtResource("10_hxqbp")
-track = ExtResource("11_bfd4d")
+track = ExtResource("31_vq7jk")
 
 [connection signal="body_entered" from="L15ToL14" to="L15ToL14" method="_on_body_entered"]
 [connection signal="body_entered" from="L15ToL16" to="L15ToL16" method="_on_body_entered"]
