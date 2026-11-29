@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dda5s36d367j3"
+path="res://.godot/imported/1.5 I wont let her (no shush).mp3-ac52cf9af8b75759b820c0729af03768.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Velgrog_Tiki/1.5 I wont let her (no shush).mp3"
+dest_files=["res://.godot/imported/1.5 I wont let her (no shush).mp3-ac52cf9af8b75759b820c0729af03768.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

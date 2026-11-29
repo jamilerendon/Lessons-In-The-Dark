@@ -10,7 +10,9 @@
 [ext_resource type="PackedScene" uid="uid://dsru0pb0ktb4f" path="res://Scene/Dialogue/dialogue_trigger.tscn" id="7_kyj83"]
 [ext_resource type="PackedScene" uid="uid://doxg5ai681w1t" path="res://Scene/dialogue_ui.tscn" id="7_p26qr"]
 [ext_resource type="Texture2D" uid="uid://d1x6f8ng0m6h5" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikifear.png" id="8_038vy"]
+[ext_resource type="AudioStream" uid="uid://csdywcjrn8fxb" path="res://Assets/Created Assets/Voice Lines/Velgrog_Tiki/4. No, dont go there....mp3" id="9_1la0q"]
 [ext_resource type="Script" uid="uid://c4r0jkkjf8li7" path="res://Scripts/Level_Music.gd" id="9_5ssxk"]
+[ext_resource type="AudioStream" uid="uid://dusvb5yytb8ci" path="res://Assets/Created Assets/Voice Lines/Velgrog_Tiki/5. You werent supposed to see that.mp3" id="10_4y44c"]
 [ext_resource type="Texture2D" uid="uid://cq36qi1cure50" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_tiki_evil1_1.png" id="10_uvl8n"]
 [ext_resource type="AudioStream" uid="uid://rpu7xcg4h15w" path="res://Assets/Music/LITD Dungeon Wrapped.mp3" id="13_uvl8n"]
 [ext_resource type="PackedScene" uid="uid://c7jjpryjr1gds" path="res://Scene/Other/ToBeContinuedTrigger.tscn" id="15_1la0q"]
@@ -2416,7 +2418,7 @@ position = Vector2(0, -1)
 position = Vector2(485, 154)
 speakerNames = Array[String](["Narrator", "Velgrog", "Narrator", "Velgrog"])
 dialogues = Array[String](["Kiki hears screams and destruction as she enters the school. She runs into the school yelling for Tiki, but starts to slow down as she sees blood everywhere. She continues on calling for Tiki, she continues to hear screams as she approaches Professor Sylvie's classroom she hears the voice.", "No, don't go there.. They won't hurt us. They won't separate us. Don't get near. Stop!", "Kiki continues to approach the classroom slowly as she reaches the door and peeks out of the side of the door. She can't see anything, so she casts the light spell and freezes. Kiki sees a terrifying sight. She sees a grotesque Viper eating something, Kiki shakingly shines the light to what Viper was eating and sees the devoured body of Amethyst. The voice speaks once more.", "You weren't supposed to see that.. but, I fixed it. I fixed it all.. They won't hurt you anymore. I will always protect you. Are you proud of me?"])
-voicelines = Array[AudioStream]([null, null, null, null])
+voicelines = Array[AudioStream]([null, ExtResource("9_1la0q"), null, ExtResource("10_4y44c")])
 leftPortraits = Array[Texture2D]([null, null, null, ExtResource("8_038vy")])
 rightPortraits = Array[Texture2D]([null, null, null, ExtResource("10_uvl8n")])
 
