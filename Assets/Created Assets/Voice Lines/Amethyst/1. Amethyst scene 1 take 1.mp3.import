@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://4v121ocphvpn"
+path="res://.godot/imported/1. Amethyst scene 1 take 1.mp3-633b4efd423fe2d3424c4e6f1ca2b6fc.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Amethyst/1. Amethyst scene 1 take 1.mp3"
+dest_files=["res://.godot/imported/1. Amethyst scene 1 take 1.mp3-633b4efd423fe2d3424c4e6f1ca2b6fc.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

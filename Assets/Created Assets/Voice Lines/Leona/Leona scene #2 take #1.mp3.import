@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://s05uaurg3oyt"
+path="res://.godot/imported/Leona scene #2 take #1.mp3-3c3856c4fb17bfac38cfef9f17650cb9.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Leona/Leona scene #2 take #1.mp3"
+dest_files=["res://.godot/imported/Leona scene #2 take #1.mp3-3c3856c4fb17bfac38cfef9f17650cb9.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

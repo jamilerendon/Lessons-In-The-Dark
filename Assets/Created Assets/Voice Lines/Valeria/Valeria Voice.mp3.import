@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://jplak8sli0nd"
+path="res://.godot/imported/Valeria Voice.mp3-a0f1874dad9be18fa5aeda00ede2ddac.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Valeria/Valeria Voice.mp3"
+dest_files=["res://.godot/imported/Valeria Voice.mp3-a0f1874dad9be18fa5aeda00ede2ddac.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
