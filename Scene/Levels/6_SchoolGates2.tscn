@@ -8901,6 +8901,13 @@ sources/0 = SubResource("TileSetAtlasSource_xg71x")
 sources/1 = SubResource("TileSetAtlasSource_xnrjw")
 sources/2 = SubResource("TileSetAtlasSource_nvryw")
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xvx6h"]
+size = Vector2(316, 174)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_xvx6h"]
+a = Vector2(0, 268)
+b = Vector2(454, 266)
+
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_ptrmd"]
 a = Vector2(65, -31)
 b = Vector2(65, 19)
@@ -8975,6 +8982,18 @@ position = Vector2(518, 422)
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1892166704]
 polygon = PackedVector2Array(0, 0, 0, 634, 1024, 634, 1024, 0, 0, 0, -1, -1, 1025, -1, 1025, 635, -1, 635, -1, -1)
+
+[node name="Building Collision" type="CollisionShape2D" parent="StaticBody2D" unique_id=1327635804]
+position = Vector2(521, 87)
+shape = SubResource("RectangleShape2D_xvx6h")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=1599463761]
+position = Vector2(583, 6)
+shape = SubResource("SegmentShape2D_xvx6h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=486479957]
+position = Vector2(0, 8)
+shape = SubResource("SegmentShape2D_xvx6h")
 
 [node name="L6ToL5" type="Area2D" parent="." unique_id=327849057 groups=["player"]]
 position = Vector2(917, 62)

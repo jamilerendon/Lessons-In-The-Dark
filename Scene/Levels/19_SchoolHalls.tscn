@@ -13,6 +13,7 @@
 [ext_resource type="Script" uid="uid://c4r0jkkjf8li7" path="res://Scripts/Level_Music.gd" id="9_5ssxk"]
 [ext_resource type="AudioStream" uid="uid://2srn2ya7eveq" path="res://Assets/Music/LITD Home.mp3" id="10_038vy"]
 [ext_resource type="Texture2D" uid="uid://cq36qi1cure50" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_tiki_evil1_1.png" id="10_uvl8n"]
+[ext_resource type="PackedScene" uid="uid://c7jjpryjr1gds" path="res://Scene/Other/ToBeContinuedTrigger.tscn" id="15_1la0q"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vj83p"]
 texture = ExtResource("1_onuoq")
@@ -2383,7 +2384,7 @@ position = Vector2(591, 155)
 texture = ExtResource("5_7cq2m")
 
 [node name="Player" parent="." unique_id=981118384 instance=ExtResource("4_p26qr")]
-position = Vector2(313, 184)
+position = Vector2(56, 198)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=44230452]
 
@@ -2412,7 +2413,7 @@ shape = SubResource("SegmentShape2D_627ol")
 position = Vector2(0, -1)
 
 [node name="DialogueTrigger" parent="." unique_id=1395628217 instance=ExtResource("7_kyj83")]
-position = Vector2(427, 393)
+position = Vector2(485, 154)
 speakerNames = Array[String](["Narrator", "Velgrog", "Narrator", "Velgrog"])
 dialogues = Array[String](["Kiki hears screams and destruction as she enters the school. She runs into the school yelling for Tiki, but starts to slow down as she sees blood everywhere. She continues on calling for Tiki, she continues to hear screams as she approaches Professor Sylvie's classroom she hears the voice.", "No, don't go there.. They won't hurt us. They won't separate us. Don't get near. Stop!", "Kiki continues to approach the classroom slowly as she reaches the door and peeks out of the side of the door. She can't see anything, so she casts the light spell and freezes. Kiki sees a terrifying sight. She sees a grotesque Viper eating something, Kiki shakingly shines the light to what Viper was eating and sees the devoured body of Amethyst. The voice speaks once more.", "You weren't supposed to see that.. but, I fixed it. I fixed it all.. They won't hurt you anymore. I will always protect you. Are you proud of me?"])
 leftPortraits = Array[Texture2D]([null, null, null, ExtResource("8_038vy")])
@@ -2423,5 +2424,8 @@ rightPortraits = Array[Texture2D]([null, null, null, ExtResource("10_uvl8n")])
 [node name="Level Music" type="Node" parent="." unique_id=861396484]
 script = ExtResource("9_5ssxk")
 track = ExtResource("10_038vy")
+
+[node name="ToBeContinuedTrigger" parent="." unique_id=547710510 instance=ExtResource("15_1la0q")]
+position = Vector2(637, 171)
 
 [connection signal="body_entered" from="L19ToL18" to="L19ToL18" method="_on_body_entered"]

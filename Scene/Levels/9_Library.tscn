@@ -4174,6 +4174,14 @@ texture = ExtResource("2_s47h5")
 [sub_resource type="TileSet" id="TileSet_jq2s7"]
 sources/0 = SubResource("TileSetAtlasSource_vdwhf")
 
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_xvx6h"]
+a = Vector2(77, 261)
+b = Vector2(164, 261)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_r56om"]
+a = Vector2(6, 163)
+b = Vector2(92, 163)
+
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_naabe"]
 a = Vector2(291, 348)
 b = Vector2(172, 348)
@@ -4233,6 +4241,26 @@ position = Vector2(211, 302)
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D2" unique_id=957893998]
 polygon = PackedVector2Array(0, 90, 0, 352, 640, 352, 640, 90, 0, 90, -1, -1, 641, -1, 641, 353, -1, 353, -1, -1)
+
+[node name="Left Desk" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1447544138]
+shape = SubResource("SegmentShape2D_xvx6h")
+
+[node name="Right Desk" type="CollisionShape2D" parent="StaticBody2D2" unique_id=1952546061]
+position = Vector2(399, 0)
+shape = SubResource("SegmentShape2D_xvx6h")
+
+[node name="Left Couch" type="CollisionPolygon2D" parent="StaticBody2D2" unique_id=1024447246]
+polygon = PackedVector2Array(103, 347, 103, 321, 44, 320, 44, 288, 20, 288, 20, 270, 6, 270, 6, 347)
+
+[node name="Right Couch" type="CollisionPolygon2D" parent="StaticBody2D2" unique_id=1423853359]
+polygon = PackedVector2Array(534, 348, 534, 320, 596, 320, 596, 288, 620, 288, 620, 270, 634, 270, 634, 348)
+
+[node name="Left Stand" type="CollisionShape2D" parent="StaticBody2D2" unique_id=274216942]
+shape = SubResource("SegmentShape2D_r56om")
+
+[node name="Right Stand" type="CollisionShape2D" parent="StaticBody2D2" unique_id=563509285]
+position = Vector2(544, 0)
+shape = SubResource("SegmentShape2D_r56om")
 
 [node name="L9ToL8" type="Area2D" parent="." unique_id=581170171]
 script = ExtResource("4_yk8ub")

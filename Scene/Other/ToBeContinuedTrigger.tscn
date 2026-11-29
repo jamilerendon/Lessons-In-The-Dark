@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://c7jjpryjr1gds"]
+
+[ext_resource type="Script" uid="uid://bbef6gpsdwe4y" path="res://Scripts/ToBeContinuedTrigger.gd" id="1_t3lmx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xvx6h"]
+size = Vector2(93, 60)
+
+[node name="ToBeContinuedTrigger" type="Area2D" unique_id=547710510]
+script = ExtResource("1_t3lmx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1813787466]
+position = Vector2(46.5, 30)
+shape = SubResource("RectangleShape2D_xvx6h")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

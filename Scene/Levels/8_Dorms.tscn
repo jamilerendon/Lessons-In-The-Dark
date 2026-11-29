@@ -4318,6 +4318,9 @@ position = Vector2(117, 91)
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1170333182]
 polygon = PackedVector2Array(0, 0, 2, 363, 640, 363, 641, 0, 0, 0, -1, -1, 642, -1, 641, 364, 1, 364, -1, -1)
 
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1652826369]
+polygon = PackedVector2Array(416, 0, 416, 26, 462, 70, 462, 150, 454, 150, 454, 186, 402, 186, 402, 218, 348, 218, 348, 150, 295, 150, 294, 219, 238, 219, 238, 186, 186, 186, 186, 150, 178, 150, 178, 70, 226, 22, 226, 0)
+
 [node name="L8ToL7" type="Area2D" parent="." unique_id=2050438937]
 position = Vector2(118, 92)
 script = ExtResource("6_h6bby")

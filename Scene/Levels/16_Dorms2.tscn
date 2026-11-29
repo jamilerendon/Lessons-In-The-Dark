@@ -5010,6 +5010,13 @@ texture = ExtResource("3_y8gxm")
 [sub_resource type="TileSet" id="TileSet_jq2s7"]
 sources/0 = SubResource("TileSetAtlasSource_4ui80")
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xvx6h"]
+size = Vector2(36, 47)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_xvx6h"]
+a = Vector2(33, 220)
+b = Vector2(32, 263)
+
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_e3gu4"]
 a = Vector2(0, -29)
 b = Vector2(0, 24)
@@ -5074,6 +5081,27 @@ position = Vector2(84, 176)
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1035043564]
 polygon = PackedVector2Array(0, 90, 0, 352, 640, 352, 640, 90, 0, 90, -1, -1, 641, -1, 641, 353, -1, 353, -1, -1)
+
+[node name="Left Couch" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1753877020]
+polygon = PackedVector2Array(103, 347, 103, 321, 44, 320, 44, 288, 20, 288, 20, 270, 6, 270, 6, 347)
+
+[node name="Right Couch" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=588428]
+polygon = PackedVector2Array(534, 348, 534, 320, 596, 320, 596, 288, 620, 288, 620, 270, 634, 270, 634, 348)
+
+[node name="Left Bed" type="CollisionShape2D" parent="StaticBody2D" unique_id=1997081412]
+position = Vector2(93, 113.5)
+shape = SubResource("RectangleShape2D_xvx6h")
+
+[node name="Right Bed" type="CollisionShape2D" parent="StaticBody2D" unique_id=306179879]
+position = Vector2(541, 113.5)
+shape = SubResource("RectangleShape2D_xvx6h")
+
+[node name="Left Plant" type="CollisionShape2D" parent="StaticBody2D" unique_id=2105681242]
+shape = SubResource("SegmentShape2D_xvx6h")
+
+[node name="Right Plant" type="CollisionShape2D" parent="StaticBody2D" unique_id=1859688779]
+position = Vector2(576, 0)
+shape = SubResource("SegmentShape2D_xvx6h")
 
 [node name="L16ToL15" type="Area2D" parent="." unique_id=2135630791]
 position = Vector2(52, 173)
