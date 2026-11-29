@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bhgvh78jgwfmd"
+path="res://.godot/imported/1. Uhm hello.mp3-36e66ce2d9e76c8ed4ddafafa19daf57.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Lexi/1. Uhm hello.mp3"
+dest_files=["res://.godot/imported/1. Uhm hello.mp3-36e66ce2d9e76c8ed4ddafafa19daf57.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

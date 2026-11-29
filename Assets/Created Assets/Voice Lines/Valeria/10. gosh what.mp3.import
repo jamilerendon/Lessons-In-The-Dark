@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://4eggfn7xmove"
+path="res://.godot/imported/10. gosh what.mp3-36e537324640d75a57015de2a2c55fce.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Valeria/10. gosh what.mp3"
+dest_files=["res://.godot/imported/10. gosh what.mp3-36e537324640d75a57015de2a2c55fce.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b7b15pg2aub1g"
+path="res://.godot/imported/7. kiki can you stay after class.mp3-58477321a56dd2c60424b9d9cd3a2f47.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Professor Sylvie/7. kiki can you stay after class.mp3"
+dest_files=["res://.godot/imported/7. kiki can you stay after class.mp3-58477321a56dd2c60424b9d9cd3a2f47.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

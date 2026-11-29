@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://fyt88kio73c3"
+path="res://.godot/imported/7. the boyfriend is here.mp3-c778a0688f2ddfdd9e96a94b99c0e306.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Valeria/7. the boyfriend is here.mp3"
+dest_files=["res://.godot/imported/7. the boyfriend is here.mp3-c778a0688f2ddfdd9e96a94b99c0e306.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

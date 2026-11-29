@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://h4ub7mb1aont"
+path="res://.godot/imported/3. apparently she was accepted into the school.mp3-4b7c59a1e82fce745b7ff355e3138c79.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Valeria/3. apparently she was accepted into the school.mp3"
+dest_files=["res://.godot/imported/3. apparently she was accepted into the school.mp3-4b7c59a1e82fce745b7ff355e3138c79.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

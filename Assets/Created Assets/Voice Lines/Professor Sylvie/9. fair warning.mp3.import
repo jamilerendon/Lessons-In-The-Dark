@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://o676sccywipg"
+path="res://.godot/imported/9. fair warning.mp3-e1dda98df0042d014a1c7aa750f2dcb7.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Professor Sylvie/9. fair warning.mp3"
+dest_files=["res://.godot/imported/9. fair warning.mp3-e1dda98df0042d014a1c7aa750f2dcb7.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b7o4uuod8e6lg"
+path="res://.godot/imported/1. silence in the class!.mp3-502121e15b45e797140601b5443922d7.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Professor Sylvie/1. silence in the class!.mp3"
+dest_files=["res://.godot/imported/1. silence in the class!.mp3-502121e15b45e797140601b5443922d7.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

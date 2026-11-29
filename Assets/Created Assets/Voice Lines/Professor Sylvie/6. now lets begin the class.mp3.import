@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://xnyvmw1ypkpv"
+path="res://.godot/imported/6. now lets begin the class.mp3-a3b0444e3afac9081ef4309df00b234a.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Professor Sylvie/6. now lets begin the class.mp3"
+dest_files=["res://.godot/imported/6. now lets begin the class.mp3-a3b0444e3afac9081ef4309df00b234a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

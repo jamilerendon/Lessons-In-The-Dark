@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dyakyqxa14nbd"
+path="res://.godot/imported/3. sneezes.mp3-75ff30b3df53df009255313b10b52f46.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Lexi/3. sneezes.mp3"
+dest_files=["res://.godot/imported/3. sneezes.mp3-75ff30b3df53df009255313b10b52f46.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://oxffvs31c1n7"
+path="res://.godot/imported/5. wait what.mp3-141a6c6f7477735c39dd84584b604fb7.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Valeria/5. wait what.mp3"
+dest_files=["res://.godot/imported/5. wait what.mp3-141a6c6f7477735c39dd84584b604fb7.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
