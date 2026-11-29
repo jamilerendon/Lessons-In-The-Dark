@@ -309,11 +309,11 @@ layout_mode = 2
 text = "Kiki - Jamile Rendon-Torres
 Jaime - Dorian Villegas
 Lexi & Professor Sylvie - letsplaykay
-Jane - Alexis
+Jane - 
 Tiki - Jason
 Amethyst & Leona - Janely Rendon-Torres
 Viper - Ann Le
-Valeria - 
+Valeria - NiniAlex
 "
 
 [node name="Music Artists" type="Label" parent="Credits/ScrollContainer/VBoxContainer" unique_id=476170641]
