@@ -68,4 +68,4 @@ func _on_quit_and_save_pressed():
 	get_tree().quit()
 
 func _save_game():
-	print("Game saved!")
+	return
