@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cosapkiqilwup"
+path="res://.godot/imported/43. Dorm building 4.mp3-f091f47daec9067bc9bfa9fa71c37642.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jane/43. Dorm building 4.mp3"
+dest_files=["res://.godot/imported/43. Dorm building 4.mp3-f091f47daec9067bc9bfa9fa71c37642.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

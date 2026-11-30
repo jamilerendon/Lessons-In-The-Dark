@@ -12,13 +12,17 @@
 [ext_resource type="Texture2D" uid="uid://c8qt2yaac5bns" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikineutral.png" id="9_dxibe"]
 [ext_resource type="AudioStream" uid="uid://ux4bm3b342xt" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 18.mp3" id="9_p8a6g"]
 [ext_resource type="Script" uid="uid://c4r0jkkjf8li7" path="res://Scripts/Level_Music.gd" id="9_p12ux"]
+[ext_resource type="AudioStream" uid="uid://d0hg0ob1ol8n7" path="res://Assets/Created Assets/Voice Lines/Jane/17. Here is the library.mp3" id="9_ppux1"]
 [ext_resource type="Texture2D" uid="uid://dxhjemi3fjrrj" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikihappy.png" id="10_s3os7"]
 [ext_resource type="AudioStream" uid="uid://bkwdr8021m5ih" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 19.mp3" id="10_xv7d2"]
 [ext_resource type="Texture2D" uid="uid://iigjcedxtflg" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Neutral_1.png" id="11_pmy2e"]
 [ext_resource type="Texture2D" uid="uid://d1x6f8ng0m6h5" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikifear.png" id="11_s3os7"]
 [ext_resource type="AudioStream" uid="uid://hoqtbf340yx3" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 20.mp3" id="11_xv7d2"]
+[ext_resource type="AudioStream" uid="uid://bo0yp8523knkh" path="res://Assets/Created Assets/Voice Lines/Jane/18. Most animals are allowed.mp3" id="11_y41lu"]
 [ext_resource type="Texture2D" uid="uid://dipxnock3ngfl" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Happy_1.png" id="12_p8a6g"]
 [ext_resource type="AudioStream" uid="uid://vcleh1efymcv" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 21.mp3" id="12_s3fls"]
+[ext_resource type="AudioStream" uid="uid://cx6wl74ntbhoc" path="res://Assets/Created Assets/Voice Lines/Jane/19. What stares.mp3" id="13_b8ndt"]
+[ext_resource type="AudioStream" uid="uid://cnmeu4rfg6qa8" path="res://Assets/Created Assets/Voice Lines/Jane/20. Don’t worry about the stares.mp3" id="15_umw2c"]
 [ext_resource type="AudioStream" uid="uid://dy0md3pr8byqm" path="res://Assets/Music/LITD Vonaria Wrapped.mp3" id="20_s3fls"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_aeag7"]
@@ -4290,7 +4294,7 @@ position = Vector2(43, 3)
 position = Vector2(256, 143)
 speakerNames = Array[String](["Narrator", "Jane", "Kiki", "Jane", "Kiki", "Jane", "Kiki", "Jane", "Kiki"])
 dialogues = Array[String](["Jane takes Kiki to the library.", "Here is the library. We're normally not allowed in there until the second day of school. It's the first day right now. So we gotta go to our classes, have the professors give us a list of what textbooks we need, then go to the library.  ", "Oh okay wait, are birds allowed in the school actually?", "Most animals are allowed as long as they aren't aggressive or massive, and they need to be trained. Most animals here are cats, birds, some small dogs, some people have mice, and hamsters. I even saw a ferret and a possum once.", "It's good to hear, Tiki is trained at least around me. I don't know how he will behave with others, I don't think he likes the stares I get from people.", "What stares?", "Everywhere I go people stare at me… it creeps me out. It's because I'm the only one in this school that doesn't have the magic aura around me.", "Don’t worry about the stares, truthfully.. I did… also judge you for not having the magical aura, BUT I went out of my way to get to know you and I know you have great potential, so don't worry about them and focus on yourself okay? Now come on, we have a few minutes left before class starts. Let me show you where the cafeteria is.", "Thank you Jane."])
-voicelines = Array[AudioStream]([null, null, ExtResource("9_p8a6g"), null, ExtResource("10_xv7d2"), null, ExtResource("11_xv7d2"), null, ExtResource("12_s3fls")])
+voicelines = Array[AudioStream]([null, ExtResource("9_ppux1"), ExtResource("9_p8a6g"), ExtResource("11_y41lu"), ExtResource("10_xv7d2"), ExtResource("13_b8ndt"), ExtResource("11_xv7d2"), ExtResource("15_umw2c"), ExtResource("12_s3fls")])
 leftPortraits = Array[Texture2D]([null, ExtResource("9_dxibe"), ExtResource("9_dxibe"), ExtResource("9_dxibe"), ExtResource("10_s3os7"), ExtResource("10_s3os7"), ExtResource("11_s3os7"), ExtResource("11_s3os7"), ExtResource("10_s3os7")])
 rightPortraits = Array[Texture2D]([null, ExtResource("11_pmy2e"), ExtResource("11_pmy2e"), ExtResource("12_p8a6g"), ExtResource("12_p8a6g"), ExtResource("11_pmy2e"), ExtResource("11_pmy2e"), ExtResource("12_p8a6g"), ExtResource("12_p8a6g")])
 

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://blg4o2c3cv20p"
+path="res://.godot/imported/52. Only the level of wand and magic user 2.mp3-624386fdd577f2400d8d7ce2f533dcde.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jane/52. Only the level of wand and magic user 2.mp3"
+dest_files=["res://.godot/imported/52. Only the level of wand and magic user 2.mp3-624386fdd577f2400d8d7ce2f533dcde.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -12,12 +12,18 @@
 [ext_resource type="Script" uid="uid://c4r0jkkjf8li7" path="res://Scripts/Level_Music.gd" id="9_yao5i"]
 [ext_resource type="AudioStream" uid="uid://b01a74n16bhch" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 55.mp3" id="10_2wwcl"]
 [ext_resource type="Texture2D" uid="uid://dxhjemi3fjrrj" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikihappy.png" id="10_4ui80"]
+[ext_resource type="AudioStream" uid="uid://cpro842rxeace" path="res://Assets/Created Assets/Voice Lines/Jane/49. Alright Kiki, listen up!.mp3" id="10_qi1kp"]
+[ext_resource type="AudioStream" uid="uid://cv00qjdp3f31s" path="res://Assets/Created Assets/Voice Lines/Jane/50. Use the materials to upgrade your wand.mp3" id="11_a1ykl"]
 [ext_resource type="Texture2D" uid="uid://iigjcedxtflg" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Neutral_1.png" id="11_gwqv3"]
 [ext_resource type="Texture2D" uid="uid://c8qt2yaac5bns" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikineutral.png" id="11_ldo5q"]
 [ext_resource type="AudioStream" uid="uid://c5ct2u22q08vy" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 56.mp3" id="11_qi1kp"]
+[ext_resource type="AudioStream" uid="uid://r5bjbexijp5a" path="res://Assets/Created Assets/Voice Lines/Jane/51. Now use the spell.mp3" id="12_8ckys"]
 [ext_resource type="AudioStream" uid="uid://b2kymowy6aokw" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 57.mp3" id="12_a1ykl"]
 [ext_resource type="Texture2D" uid="uid://dysn0gh6aqoaw" path="res://Assets/Created Assets/Characters/Pixel Sprites/JaneCharacterBase_1.png" id="12_twalr"]
 [ext_resource type="Texture2D" uid="uid://dipxnock3ngfl" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Happy_1.png" id="13_474sl"]
+[ext_resource type="AudioStream" uid="uid://blg4o2c3cv20p" path="res://Assets/Created Assets/Voice Lines/Jane/52. Only the level of wand and magic user 2.mp3" id="14_ampd6"]
+[ext_resource type="AudioStream" uid="uid://dvf2hfb1pve7o" path="res://Assets/Created Assets/Voice Lines/Jane/53. No problem bestie!.mp3" id="16_w2gi3"]
+[ext_resource type="AudioStream" uid="uid://0fctgqinubhp" path="res://Assets/Created Assets/Voice Lines/Jane/54. Goodnight bestie!.mp3" id="18_3fsao"]
 [ext_resource type="AudioStream" uid="uid://dy0md3pr8byqm" path="res://Assets/Music/LITD Vonaria Wrapped.mp3" id="19_2wwcl"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gnumx"]
@@ -5132,7 +5138,7 @@ position = Vector2(-7, 0)
 position = Vector2(222, 143)
 speakerNames = Array[String](["Jane", "Narrator", "Jane", "Narrator", "Jane", "Narrator", "Kiki", "Jane", "Kiki", "Jane", "Kiki", "Jane", "Narrator"])
 dialogues = Array[String](["Alright Kiki, listen up! You have a few things here, let's get the obvious stuff out the way. Here is the closet, don't think I need to explain stuff here, and then over here is your cauldron so you can make magic potions for stuff like healing, strength, speed, etc. Then over here is your grimoire stand. You know the book Professor Sylvie told you to get, you put it on the stand. This is so you can study all you need to know about the different magic spells, what they do, their stats and casting movement. And lastly you got the wand stand. This is to upgrade your wand and to customize it, just get the stuff you need, bring it here and boom you upgrade your wand. Here take this.", "Jane hands Kiki some materials. ", "Use the materials to upgrade your wand and look at your grimoire to look for the creation spell. ", "Kiki does as instructed. ", "Now use the spell to create a place for Tiki to sleep in.", "Kiki casts creation and creates a fancy parrot cage for Tiki. Tiki is very excited about his new cage.", "Omg, I love the cage. Is there a limit to the creation spell?", "Only the level of the wand and magic user.", "That's so cool! Thank you Jane, for everything, really.", "No problem bestie! I got you, alright, I'm tired so I’ll go to my dorm and get some sleep. You should sleep too Kiki, you’re gonna need it.", "I will don't worry, I'll see you tomorrow morning, good night..", "Goodnight bestie!", "The first day is now over."])
-voicelines = Array[AudioStream]([null, null, null, null, null, null, ExtResource("10_2wwcl"), null, ExtResource("11_qi1kp"), null, ExtResource("12_a1ykl"), null, null])
+voicelines = Array[AudioStream]([ExtResource("10_qi1kp"), null, ExtResource("11_a1ykl"), null, ExtResource("12_8ckys"), null, ExtResource("10_2wwcl"), ExtResource("14_ampd6"), ExtResource("11_qi1kp"), ExtResource("16_w2gi3"), ExtResource("12_a1ykl"), ExtResource("18_3fsao"), null])
 leftPortraits = Array[Texture2D]([null, null, null, null, null, null, ExtResource("10_4ui80"), null, ExtResource("10_4ui80"), null, ExtResource("11_ldo5q"), null, null])
 rightPortraits = Array[Texture2D]([ExtResource("11_gwqv3"), null, ExtResource("11_gwqv3"), null, ExtResource("11_gwqv3"), null, null, ExtResource("11_gwqv3"), null, ExtResource("13_474sl"), null, ExtResource("13_474sl"), null])
 

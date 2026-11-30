@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://14p84ary35q5"
+path="res://.godot/imported/41. Kiki listen you are special.mp3-abc019433c158164e2d7bd7979f8bdf1.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jane/41. Kiki listen you are special.mp3"
+dest_files=["res://.godot/imported/41. Kiki listen you are special.mp3-abc019433c158164e2d7bd7979f8bdf1.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

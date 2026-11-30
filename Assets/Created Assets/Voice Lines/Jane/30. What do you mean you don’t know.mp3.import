@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cijob020ki5j3"
+path="res://.godot/imported/30. What do you mean you don’t know.mp3-cc510ecbe374a723566a10740bb94364.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jane/30. What do you mean you don’t know.mp3"
+dest_files=["res://.godot/imported/30. What do you mean you don’t know.mp3-cc510ecbe374a723566a10740bb94364.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

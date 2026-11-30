@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cnic2j25627n"
+path="res://.godot/imported/44. Oh! Wow that’s so awesome!.mp3-7e1c28a0a37027664c458942a850148a.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jane/44. Oh! Wow that’s so awesome!.mp3"
+dest_files=["res://.godot/imported/44. Oh! Wow that’s so awesome!.mp3-7e1c28a0a37027664c458942a850148a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

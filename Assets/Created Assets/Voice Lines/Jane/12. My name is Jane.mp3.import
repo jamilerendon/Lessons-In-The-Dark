@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dchu4opcnmq76"
+path="res://.godot/imported/12. My name is Jane.mp3-ee07d5a20d272a34ca53ca8fc7ce4980.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jane/12. My name is Jane.mp3"
+dest_files=["res://.godot/imported/12. My name is Jane.mp3-ee07d5a20d272a34ca53ca8fc7ce4980.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

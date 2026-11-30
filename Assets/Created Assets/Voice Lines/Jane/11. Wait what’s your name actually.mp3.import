@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://w7pog2k4lgq0"
+path="res://.godot/imported/11. Wait what’s your name actually.mp3-946e66eebbc1f79a0fc24dda3a12e9c8.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jane/11. Wait what’s your name actually.mp3"
+dest_files=["res://.godot/imported/11. Wait what’s your name actually.mp3-946e66eebbc1f79a0fc24dda3a12e9c8.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

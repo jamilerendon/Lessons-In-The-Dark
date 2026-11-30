@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c6dsehaw4svi3"
+path="res://.godot/imported/47. Alright Kiki!.mp3-9bce75c6724b01f4412c6759e79a3434.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jane/47. Alright Kiki!.mp3"
+dest_files=["res://.godot/imported/47. Alright Kiki!.mp3-9bce75c6724b01f4412c6759e79a3434.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

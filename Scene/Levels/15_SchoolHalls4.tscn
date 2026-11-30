@@ -23,13 +23,18 @@
 [ext_resource type="AudioStream" uid="uid://dp83fbqniljim" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 52.mp3" id="13_vuabk"]
 [ext_resource type="AudioStream" uid="uid://c4gjseahjltiv" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 53.mp3" id="14_vuabk"]
 [ext_resource type="Texture2D" uid="uid://7k8c5rytx1bw" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_jaime_happy_bust_1.png" id="15_oxcyt"]
+[ext_resource type="AudioStream" uid="uid://cnic2j25627n" path="res://Assets/Created Assets/Voice Lines/Jane/44. Oh! Wow that’s so awesome!.mp3" id="15_plyjm"]
 [ext_resource type="AudioStream" uid="uid://1h2busv6kbcu" path="res://Assets/Created Assets/Voice Lines/Jaime/22. Chud.mp3" id="15_t5knq"]
 [ext_resource type="AudioStream" uid="uid://ccyjd0w3xs0gm" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 54.mp3" id="15_wle28"]
 [ext_resource type="AudioStream" uid="uid://co34ot2ieentg" path="res://Assets/Created Assets/Voice Lines/Jaime/23. Dragging it.mp3" id="16_2t1nr"]
 [ext_resource type="Texture2D" uid="uid://dysn0gh6aqoaw" path="res://Assets/Created Assets/Characters/Pixel Sprites/JaneCharacterBase_1.png" id="17_oce2i"]
+[ext_resource type="AudioStream" uid="uid://d183ty4awj1u2" path="res://Assets/Created Assets/Voice Lines/Jane/45. Oh, you are a chud.mp3" id="17_om2y8"]
 [ext_resource type="AudioStream" uid="uid://c5mvwoj8mkwjm" path="res://Assets/Created Assets/Voice Lines/Jaime/24. Dont worry.mp3" id="18_4penr"]
 [ext_resource type="AudioStream" uid="uid://b1dpxdyja51fa" path="res://Assets/Created Assets/Voice Lines/Jaime/25. Still dragging.mp3" id="19_mxcf5"]
+[ext_resource type="AudioStream" uid="uid://bi7vqet6kruds" path="res://Assets/Created Assets/Voice Lines/Jane/46. Basically Jamie.mp3" id="21_om2y8"]
 [ext_resource type="AudioStream" uid="uid://dmjnw151y1kdl" path="res://Assets/Created Assets/Voice Lines/Jaime/26. Let me know (flirty).mp3" id="21_vq7jk"]
+[ext_resource type="AudioStream" uid="uid://c6dsehaw4svi3" path="res://Assets/Created Assets/Voice Lines/Jane/47. Alright Kiki!.mp3" id="23_g4a17"]
+[ext_resource type="AudioStream" uid="uid://cfnexx404xd7t" path="res://Assets/Created Assets/Voice Lines/Jane/48. I know right!.mp3" id="25_r7jdh"]
 [ext_resource type="AudioStream" uid="uid://dy0md3pr8byqm" path="res://Assets/Music/LITD Vonaria Wrapped.mp3" id="31_vq7jk"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lkjea"]
@@ -2438,7 +2443,7 @@ position = Vector2(31, -4)
 position = Vector2(460, 153)
 speakerNames = Array[String](["Narrator", "Jaime", "Jane and Kiki", "Jaime", "Kiki", "Jane", "Jaime", "Jane", "Jaime", "Kiki", "Jaime", "Jane", "Jaime", "Narrator", "Jane", "Narrator", "Kiki", "Jane", "Jaime", "Kiki"])
 dialogues = Array[String](["The four of them hug and start to head to their dorms.", "What dorm building are you guys at?", "Dorm building 4.", "Yo, you guys for real? I'm also at dorm building 4. What rooms are you in? I'm in room 13.", "Oh, you're Jane's roommate, that's cool, we're all together.", "Oh! That's so awesome! Wow, having a chud as a roommate.", "CHUD? What do you mean CHUD I'm not a chud.", "Oh, you are a chud, the chudiest of them all.", "Okay, you're just dragging it bro.", "What's a chud?", "Don't worry about it.", "Basically Jamie.", "Okay bro, still dragging it.", "The four arrive at the dorm rooms.", "Alright Kiki! This is your dorm. You don't have a roommate so your room is gonna be empty. Open it using the magic guide on your dorm handbook.", "Kiki uses the guide to open the door.", "Oh, using magic for the door is cool.", "I know right! Jamie, you go settle in our dorm, I’ll help Kiki.", "Alright, let me know if you need anything. It was nice meeting you Kiki. I look forward to getting to know you better.", "Same, I… look forward to it."])
-voicelines = Array[AudioStream]([null, ExtResource("11_488gj"), ExtResource("11_oxcyt"), ExtResource("13_t5knq"), ExtResource("12_dah4j"), null, ExtResource("15_t5knq"), null, ExtResource("16_2t1nr"), ExtResource("13_vuabk"), ExtResource("18_4penr"), null, ExtResource("19_mxcf5"), null, null, null, ExtResource("14_vuabk"), null, ExtResource("21_vq7jk"), ExtResource("15_wle28")])
+voicelines = Array[AudioStream]([null, ExtResource("11_488gj"), ExtResource("11_oxcyt"), ExtResource("13_t5knq"), ExtResource("12_dah4j"), ExtResource("15_plyjm"), ExtResource("15_t5knq"), ExtResource("17_om2y8"), ExtResource("16_2t1nr"), ExtResource("13_vuabk"), ExtResource("18_4penr"), ExtResource("21_om2y8"), ExtResource("19_mxcf5"), null, ExtResource("23_g4a17"), null, ExtResource("14_vuabk"), ExtResource("25_r7jdh"), ExtResource("21_vq7jk"), ExtResource("15_wle28")])
 leftPortraits = Array[Texture2D]([null, null, ExtResource("9_2rt7q"), null, ExtResource("10_oce2i"), null, null, null, null, ExtResource("9_2rt7q"), null, null, null, null, null, null, ExtResource("9_2rt7q"), null, null, ExtResource("10_oce2i")])
 rightPortraits = Array[Texture2D]([null, ExtResource("13_14a6k"), ExtResource("12_14a6k"), ExtResource("15_oxcyt"), null, ExtResource("13_oxcyt"), ExtResource("13_14a6k"), ExtResource("13_oxcyt"), ExtResource("13_14a6k"), null, ExtResource("13_14a6k"), ExtResource("12_14a6k"), ExtResource("13_14a6k"), null, ExtResource("12_14a6k"), null, null, ExtResource("13_oxcyt"), ExtResource("15_oxcyt"), null])
 

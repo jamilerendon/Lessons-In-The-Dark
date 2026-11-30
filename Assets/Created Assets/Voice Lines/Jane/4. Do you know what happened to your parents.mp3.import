@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dy2kkga713jgt"
+path="res://.godot/imported/4. Do you know what happened to your parents.mp3-b39b4881f749398bbf670d4e770a0904.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jane/4. Do you know what happened to your parents.mp3"
+dest_files=["res://.godot/imported/4. Do you know what happened to your parents.mp3-b39b4881f749398bbf670d4e770a0904.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

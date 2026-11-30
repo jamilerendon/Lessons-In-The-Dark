@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://f1ywcgy5o2bc"
+path="res://.godot/imported/2. Wait you can use magic.mp3-11d26df5da6078431f21667659d2bd4e.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jane/2. Wait you can use magic.mp3"
+dest_files=["res://.godot/imported/2. Wait you can use magic.mp3-11d26df5da6078431f21667659d2bd4e.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://53s7tbsnvuba"
+path="res://.godot/imported/3. Show me something!.mp3-ebb58c5bf67216111757dbcbc77f78ac.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jane/3. Show me something!.mp3"
+dest_files=["res://.godot/imported/3. Show me something!.mp3-ebb58c5bf67216111757dbcbc77f78ac.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

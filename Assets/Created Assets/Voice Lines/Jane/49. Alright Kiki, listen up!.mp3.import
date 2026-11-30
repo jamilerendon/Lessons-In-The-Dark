@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cpro842rxeace"
+path="res://.godot/imported/49. Alright Kiki, listen up!.mp3-1eb3239b51acfcc08631bde1786575fa.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jane/49. Alright Kiki, listen up!.mp3"
+dest_files=["res://.godot/imported/49. Alright Kiki, listen up!.mp3-1eb3239b51acfcc08631bde1786575fa.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

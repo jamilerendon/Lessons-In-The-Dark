@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://tag5lwhgw2m"
+path="res://.godot/imported/14. Dorms.mp3-d9e0fca9454070b05f32eb5c3dc4b277.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jane/14. Dorms.mp3"
+dest_files=["res://.godot/imported/14. Dorms.mp3-d9e0fca9454070b05f32eb5c3dc4b277.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

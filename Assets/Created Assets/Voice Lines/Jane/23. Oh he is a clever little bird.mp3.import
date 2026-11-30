@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cgqinlshxtg0c"
+path="res://.godot/imported/23. Oh he is a clever little bird.mp3-f43c9777da1f2e78220f35aea4f93ced.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jane/23. Oh he is a clever little bird.mp3"
+dest_files=["res://.godot/imported/23. Oh he is a clever little bird.mp3-f43c9777da1f2e78220f35aea4f93ced.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

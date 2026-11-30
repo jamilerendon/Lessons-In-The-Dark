@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://btokyfj5dfxgn"
+path="res://.godot/imported/8. Oh yeah, absolutely.mp3-9173404208e6fe5530188d617ab9c1b8.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jane/8. Oh yeah, absolutely.mp3"
+dest_files=["res://.godot/imported/8. Oh yeah, absolutely.mp3-9173404208e6fe5530188d617ab9c1b8.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

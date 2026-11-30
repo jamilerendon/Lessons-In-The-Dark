@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d0hg0ob1ol8n7"
+path="res://.godot/imported/17. Here is the library.mp3-81562b5ed608a7eab2579df4d55efcfa.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jane/17. Here is the library.mp3"
+dest_files=["res://.godot/imported/17. Here is the library.mp3-81562b5ed608a7eab2579df4d55efcfa.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

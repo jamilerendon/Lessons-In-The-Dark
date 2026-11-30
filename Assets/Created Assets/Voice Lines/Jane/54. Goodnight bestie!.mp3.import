@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://0fctgqinubhp"
+path="res://.godot/imported/54. Goodnight bestie!.mp3-f6b2b7578fee6f401e046c5d547de218.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jane/54. Goodnight bestie!.mp3"
+dest_files=["res://.godot/imported/54. Goodnight bestie!.mp3-f6b2b7578fee6f401e046c5d547de218.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

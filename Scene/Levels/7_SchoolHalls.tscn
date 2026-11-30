@@ -10,10 +10,12 @@
 [ext_resource type="PackedScene" uid="uid://dsru0pb0ktb4f" path="res://Scene/Dialogue/dialogue_trigger.tscn" id="8_aujjt"]
 [ext_resource type="PackedScene" uid="uid://doxg5ai681w1t" path="res://Scene/dialogue_ui.tscn" id="9_hh8qp"]
 [ext_resource type="Texture2D" uid="uid://c8qt2yaac5bns" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikineutral.png" id="9_rg1ul"]
+[ext_resource type="AudioStream" uid="uid://bi447e707x35y" path="res://Assets/Created Assets/Voice Lines/Jane/13. What dorm building are you on.mp3" id="10_bkgrm"]
 [ext_resource type="AudioStream" uid="uid://f5wbritvwlj" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 16.mp3" id="10_grf0e"]
 [ext_resource type="Texture2D" uid="uid://iigjcedxtflg" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Neutral_1.png" id="10_o00a8"]
 [ext_resource type="Script" uid="uid://c4r0jkkjf8li7" path="res://Scripts/Level_Music.gd" id="10_o7j81"]
 [ext_resource type="Texture2D" uid="uid://dipxnock3ngfl" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Happy_1.png" id="11_o00a8"]
+[ext_resource type="AudioStream" uid="uid://tag5lwhgw2m" path="res://Assets/Created Assets/Voice Lines/Jane/14. Dorms.mp3" id="12_q0nl5"]
 [ext_resource type="Texture2D" uid="uid://dysn0gh6aqoaw" path="res://Assets/Created Assets/Characters/Pixel Sprites/JaneCharacterBase_1.png" id="15_v8qf1"]
 [ext_resource type="AudioStream" uid="uid://dy0md3pr8byqm" path="res://Assets/Music/LITD Vonaria Wrapped.mp3" id="16_grf0e"]
 
@@ -2417,7 +2419,7 @@ position = Vector2(-54, 1)
 position = Vector2(134, 147)
 speakerNames = Array[String](["Narrator", "Jane", "Kiki", "Jane"])
 dialogues = Array[String](["Jane takes Kiki around the school first to get her schedule at the admissions room, while in the admissions room Jane asks Kiki about the dorm she is staying at.", "What dorm building are you on?", "Uh let me see. Where does it say? Oh wait, I found it, in dorm building 4 in room number 12 it says no occupancy.", "Oh you got a solo dorm you don’t have a roommate, but you're legit right next to my dorm. I'm in dorm number 13 so we are basically roommates. Come, let me show you where the building is."])
-voicelines = Array[AudioStream]([null, null, ExtResource("10_grf0e"), null])
+voicelines = Array[AudioStream]([null, ExtResource("10_bkgrm"), ExtResource("10_grf0e"), ExtResource("12_q0nl5")])
 leftPortraits = Array[Texture2D]([null, ExtResource("9_rg1ul"), ExtResource("9_rg1ul"), ExtResource("9_rg1ul")])
 rightPortraits = Array[Texture2D]([null, ExtResource("10_o00a8"), ExtResource("10_o00a8"), ExtResource("11_o00a8")])
 

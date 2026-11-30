@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cnmeu4rfg6qa8"
+path="res://.godot/imported/20. Don’t worry about the stares.mp3-bef0254c7c25beddae68b3fc63f60563.mp3str"
+
+[deps]
+
+source_file="res://Assets/Created Assets/Voice Lines/Jane/20. Don’t worry about the stares.mp3"
+dest_files=["res://.godot/imported/20. Don’t worry about the stares.mp3-bef0254c7c25beddae68b3fc63f60563.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

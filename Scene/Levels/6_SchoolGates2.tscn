@@ -11,16 +11,23 @@
 [ext_resource type="AudioStream" uid="uid://3hl1vyg6voou" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 10.mp3" id="9_5w7mw"]
 [ext_resource type="Texture2D" uid="uid://c8qt2yaac5bns" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikineutral.png" id="9_43kob"]
 [ext_resource type="Script" uid="uid://c4r0jkkjf8li7" path="res://Scripts/Level_Music.gd" id="9_a2t7c"]
+[ext_resource type="AudioStream" uid="uid://cep63shs2wsq4" path="res://Assets/Created Assets/Voice Lines/Jane/6. Wait, did you not look for them_.mp3" id="9_uujp2"]
 [ext_resource type="AudioStream" uid="uid://blrwiuxgt6e8h" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 11.mp3" id="10_pu13w"]
 [ext_resource type="Texture2D" uid="uid://dxhjemi3fjrrj" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_kikihappy.png" id="10_xppx4"]
 [ext_resource type="Texture2D" uid="uid://dysn0gh6aqoaw" path="res://Assets/Created Assets/Characters/Pixel Sprites/JaneCharacterBase_1.png" id="11_h6ikq"]
 [ext_resource type="Texture2D" uid="uid://cdky3yg7i5cg3" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Sad_1.png" id="11_himsi"]
 [ext_resource type="AudioStream" uid="uid://qf2cuefntyqb" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 12.mp3" id="11_uh0vb"]
+[ext_resource type="AudioStream" uid="uid://c3bjc8b0m230y" path="res://Assets/Created Assets/Voice Lines/Jane/7. Omg.mp3" id="11_xg71x"]
 [ext_resource type="Texture2D" uid="uid://dipxnock3ngfl" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Happy_1.png" id="12_es6yc"]
 [ext_resource type="AudioStream" uid="uid://c08oh3n1ewyde" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 13.mp3" id="12_pcjkm"]
 [ext_resource type="AudioStream" uid="uid://d1qn1lqgjs1ld" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 14.mp3" id="13_uujp2"]
+[ext_resource type="AudioStream" uid="uid://btokyfj5dfxgn" path="res://Assets/Created Assets/Voice Lines/Jane/8. Oh yeah, absolutely.mp3" id="13_xnrjw"]
 [ext_resource type="Texture2D" uid="uid://iigjcedxtflg" path="res://Assets/Created Assets/Characters/Character PNGs/LITD_Jane_Neutral_1.png" id="13_xppx4"]
 [ext_resource type="AudioStream" uid="uid://dku2paem123sf" path="res://Assets/Created Assets/Voice Lines/Kiki/Line 15.mp3" id="14_xg71x"]
+[ext_resource type="AudioStream" uid="uid://cdb3t26cw7ckw" path="res://Assets/Created Assets/Voice Lines/Jane/9. Oh my god.mp3" id="15_nvryw"]
+[ext_resource type="AudioStream" uid="uid://bc3c5k1frcnjm" path="res://Assets/Created Assets/Voice Lines/Jane/10. Maybe one of the professors knows.mp3" id="17_nvryw"]
+[ext_resource type="AudioStream" uid="uid://w7pog2k4lgq0" path="res://Assets/Created Assets/Voice Lines/Jane/11. Wait what’s your name actually.mp3" id="18_5qhnh"]
+[ext_resource type="AudioStream" uid="uid://dchu4opcnmq76" path="res://Assets/Created Assets/Voice Lines/Jane/12. My name is Jane.mp3" id="20_ptldv"]
 [ext_resource type="AudioStream" uid="uid://5bixc5aon4aj" path="res://Assets/Music/LITD Forest Wrapped.mp3" id="22_5w7mw"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lmfi3"]
@@ -9025,7 +9032,7 @@ position = Vector2(-2, -42)
 position = Vector2(459, 197)
 speakerNames = Array[String](["Jane", "Kiki", "Jane", "Kiki", "Jane", "Kiki", "Narrator", "Jane", "Kiki", "Jane", "Narrator", "Jane", "Kiki", "Jane", "Kiki"])
 dialogues = Array[String](["Wait, did you not look for them? What do you mean the footsteps ended and they weren't anywhere to be found?", "I looked everywhere and I never found them. I was… abandoned.", "Omg, I'm so sorry. How long have you been by yourself?", "Half my… life, but I.. I made my peace with it though….. They just didn't want a kid who couldn’t conjure magic, but hey jokes on them…. Right?", "Oh yeah, absolutely you are very unique, a human born without being able to use magic and learned how, you are going to impress so many people. I know it! Not only that, you have a cute bird with you! Could I hold him?", "You can, I don't know if he will let you, he's only been around me. Tiki is my best friend. He's been by my side since my parents disappeared. Here, put your arm like this.", "Jane extends her right arm and waits for Tiki to fly to her. Tiki hesitates as he leans to her, does a small little bite then climbs to her arm Jane has made a new little friend.", "Oh my god, he loves me! This is so cool. He is a very beautiful bird. Do you know what kind of bird he is?", "I actually never did my research on him. All I know is that he's a parrot, but I don't know what kind of parrot.", "Maybe one of the professors knows, come, follow me and I'll show you around.", "Jane grabs Kiki's arm and pulls her to the school entrance. ", "Wait, What's your name actually?", "My name is Kiki. What's yours?", "My name is Jane. Nice to meet you Kiki. I know for a fact we are gonna be best friends for life. You, me, and the handsome Tiki, best friends forever!", "I look forward to it and so does Tiki."])
-voicelines = Array[AudioStream]([null, ExtResource("9_5w7mw"), null, ExtResource("10_pu13w"), null, ExtResource("11_uh0vb"), null, null, ExtResource("12_pcjkm"), null, null, null, ExtResource("13_uujp2"), null, ExtResource("14_xg71x")])
+voicelines = Array[AudioStream]([ExtResource("9_uujp2"), ExtResource("9_5w7mw"), ExtResource("11_xg71x"), ExtResource("10_pu13w"), ExtResource("13_xnrjw"), ExtResource("11_uh0vb"), null, ExtResource("15_nvryw"), ExtResource("12_pcjkm"), ExtResource("17_nvryw"), null, ExtResource("18_5qhnh"), ExtResource("13_uujp2"), ExtResource("20_ptldv"), ExtResource("14_xg71x")])
 leftPortraits = Array[Texture2D]([ExtResource("9_43kob"), ExtResource("9_43kob"), ExtResource("9_43kob"), ExtResource("9_43kob"), ExtResource("9_43kob"), ExtResource("10_xppx4"), ExtResource("10_xppx4"), ExtResource("10_xppx4"), ExtResource("9_43kob"), ExtResource("9_43kob"), ExtResource("9_43kob"), ExtResource("9_43kob"), ExtResource("9_43kob"), ExtResource("9_43kob"), ExtResource("10_xppx4")])
 rightPortraits = Array[Texture2D]([ExtResource("11_himsi"), ExtResource("11_himsi"), ExtResource("11_himsi"), ExtResource("11_himsi"), ExtResource("12_es6yc"), ExtResource("12_es6yc"), ExtResource("12_es6yc"), ExtResource("12_es6yc"), ExtResource("12_es6yc"), ExtResource("13_xppx4"), ExtResource("13_xppx4"), ExtResource("13_xppx4"), ExtResource("13_xppx4"), ExtResource("12_es6yc"), ExtResource("12_es6yc")])
 
