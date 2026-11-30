@@ -4833,7 +4833,7 @@ shape = SubResource("RectangleShape2D_f5fhm")
 script = ExtResource("4_avgp8")
 
 [node name="L12ToL11Collision" type="CollisionShape2D" parent="L12ToL11" unique_id=1820211419]
-position = Vector2(213, 352)
+position = Vector2(213, 350)
 shape = SubResource("SegmentShape2D_3xa8e")
 
 [node name="L11ToL12" type="Marker2D" parent="L12ToL11" unique_id=198967986]
@@ -4843,7 +4843,7 @@ position = Vector2(213, 298)
 script = ExtResource("5_3xa8e")
 
 [node name="L12ToL13Collision" type="CollisionShape2D" parent="L12ToL13" unique_id=1501109032]
-position = Vector2(439, 352)
+position = Vector2(439, 350)
 shape = SubResource("SegmentShape2D_r02tq")
 
 [node name="L13ToL12" type="Marker2D" parent="L12ToL13" unique_id=2015718487]

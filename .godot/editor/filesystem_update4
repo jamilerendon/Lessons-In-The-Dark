@@ -1,7 +1,2 @@
-res://Scripts/SFXVolume.gd
-res://Scripts/MainVolume.gd
-res://Scripts/MusicVolume.gd
-res://Scripts/PauseMenu.gd
-res://Scripts/TilemapSettings.gd
 res://Scene/Levels/12_Classroom.tscn
 res://Scene/Menu/PauseMenu.gdshader
