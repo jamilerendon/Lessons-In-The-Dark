@@ -14,7 +14,7 @@ func _ready():
 		if camera and tilemap:
 			lock_camera_to_tilemap(camera, tilemap)
 		else:
-			print("Skipped locking, camera or tilemap was null")
+			return
 	
 	if Transition.reopen_pause_menu:
 		Transition.reopen_pause_menu = false

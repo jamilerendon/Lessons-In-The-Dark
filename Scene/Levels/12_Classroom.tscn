@@ -4736,11 +4736,8 @@ sources/0 = SubResource("TileSetAtlasSource_s8nah")
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xvx6h"]
 size = Vector2(80, 192)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_r56om"]
-size = Vector2(107, 53)
-
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_f5fhm"]
-size = Vector2(96, 104)
+size = Vector2(96, 76)
 
 [sub_resource type="SegmentShape2D" id="SegmentShape2D_3xa8e"]
 a = Vector2(34, 0)
@@ -4828,19 +4825,15 @@ shape = SubResource("RectangleShape2D_xvx6h")
 position = Vector2(552, 256)
 shape = SubResource("RectangleShape2D_xvx6h")
 
-[node name="Teacher Desk" type="CollisionShape2D" parent="StaticBody2D" unique_id=403316897]
-position = Vector2(335.5, 139.5)
-shape = SubResource("RectangleShape2D_r56om")
-
 [node name="Middle Desk" type="CollisionShape2D" parent="StaticBody2D" unique_id=1639452204]
-position = Vector2(336, 244)
+position = Vector2(336, 245)
 shape = SubResource("RectangleShape2D_f5fhm")
 
 [node name="L12ToL11" type="Area2D" parent="." unique_id=137133627]
 script = ExtResource("4_avgp8")
 
 [node name="L12ToL11Collision" type="CollisionShape2D" parent="L12ToL11" unique_id=1820211419]
-position = Vector2(213, 345)
+position = Vector2(213, 352)
 shape = SubResource("SegmentShape2D_3xa8e")
 
 [node name="L11ToL12" type="Marker2D" parent="L12ToL11" unique_id=198967986]
@@ -4850,7 +4843,7 @@ position = Vector2(213, 298)
 script = ExtResource("5_3xa8e")
 
 [node name="L12ToL13Collision" type="CollisionShape2D" parent="L12ToL13" unique_id=1501109032]
-position = Vector2(439, 344)
+position = Vector2(439, 352)
 shape = SubResource("SegmentShape2D_r02tq")
 
 [node name="L13ToL12" type="Marker2D" parent="L12ToL13" unique_id=2015718487]
@@ -4869,10 +4862,10 @@ visible = true
 anchors_preset = 0
 anchor_right = 0.0
 anchor_bottom = 0.0
-offset_left = 47.0
-offset_top = -208.0
-offset_right = 47.0
-offset_bottom = -208.0
+offset_left = 49.0
+offset_top = -231.0
+offset_right = 49.0
+offset_bottom = -231.0
 grow_horizontal = 1
 grow_vertical = 1
 
